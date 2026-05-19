@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="40" fill="#151515"/>
+  <text x="100" y="110" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="62" font-weight="900" fill="#FFFFFF" letter-spacing="-2">BT</text>
+  <path d="M0 155 Q50 125 100 145 T200 135 L200 200 L0 200 Z" fill="#ED1C24"/>
+</svg>

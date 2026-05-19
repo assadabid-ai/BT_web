@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAFAFA"/>
+      <stop offset="1" stop-color="#F3F4F6"/>
+    </linearGradient>
+    <linearGradient id="rod" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A7A7A"/>
+      <stop offset="0.5" stop-color="#D1D5DB"/>
+      <stop offset="1" stop-color="#4B4B4B"/>
+    </linearGradient>
+    <linearGradient id="rodDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A5A5A"/>
+      <stop offset="0.5" stop-color="#9CA3AF"/>
+      <stop offset="1" stop-color="#2B2B2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- Stack of rods -->
+  <g transform="translate(20,90)">
+    <!-- Each rod is a long rectangle with ridges -->
+    <g>
+      <rect x="0" y="0" width="360" height="22" rx="11" fill="url(#rodDark)"/>
+      <g opacity="0.6">
+        <line x1="20" y1="0" x2="14" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="50" y1="0" x2="44" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="80" y1="0" x2="74" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="110" y1="0" x2="104" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="140" y1="0" x2="134" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="170" y1="0" x2="164" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="200" y1="0" x2="194" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="230" y1="0" x2="224" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="260" y1="0" x2="254" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="290" y1="0" x2="284" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="320" y1="0" x2="314" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+      </g>
+    </g>
+    <g transform="translate(0,28)">
+      <rect x="0" y="0" width="360" height="22" rx="11" fill="url(#rod)"/>
+      <g opacity="0.5">
+        <line x1="15" y1="0" x2="9" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="45" y1="0" x2="39" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="75" y1="0" x2="69" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="105" y1="0" x2="99" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="135" y1="0" x2="129" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="165" y1="0" x2="159" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="195" y1="0" x2="189" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="225" y1="0" x2="219" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="255" y1="0" x2="249" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="285" y1="0" x2="279" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="315" y1="0" x2="309" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+      </g>
+    </g>
+    <g transform="translate(0,56)">
+      <rect x="0" y="0" width="360" height="22" rx="11" fill="url(#rodDark)"/>
+      <g opacity="0.6">
+        <line x1="25" y1="0" x2="19" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="55" y1="0" x2="49" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="85" y1="0" x2="79" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="115" y1="0" x2="109" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="145" y1="0" x2="139" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="175" y1="0" x2="169" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="205" y1="0" x2="199" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="235" y1="0" x2="229" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="265" y1="0" x2="259" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="295" y1="0" x2="289" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+        <line x1="325" y1="0" x2="319" y2="22" stroke="#1B1B1B" stroke-width="1.5"/>
+      </g>
+    </g>
+    <g transform="translate(0,84)">
+      <rect x="0" y="0" width="360" height="22" rx="11" fill="url(#rod)"/>
+      <g opacity="0.5">
+        <line x1="20" y1="0" x2="14" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="50" y1="0" x2="44" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="80" y1="0" x2="74" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="110" y1="0" x2="104" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="140" y1="0" x2="134" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="170" y1="0" x2="164" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="200" y1="0" x2="194" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="230" y1="0" x2="224" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="260" y1="0" x2="254" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="290" y1="0" x2="284" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+        <line x1="320" y1="0" x2="314" y2="22" stroke="#2B2B2B" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Red tag -->
+  <g transform="translate(290,60)">
+    <rect width="80" height="28" rx="6" fill="#ED1C24"/>
+    <text x="40" y="19" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#FFFFFF">SARIA</text>
+  </g>
+
+  <ellipse cx="200" cy="232" rx="180" ry="5" fill="#000" opacity="0.08"/>
+</svg>

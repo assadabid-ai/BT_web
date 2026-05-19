@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAFAFA"/>
+      <stop offset="1" stop-color="#F3F4F6"/>
+    </linearGradient>
+    <linearGradient id="blkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C5C8CC"/>
+      <stop offset="1" stop-color="#9CA1A6"/>
+    </linearGradient>
+    <linearGradient id="blkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8ACB0"/>
+      <stop offset="1" stop-color="#6B7075"/>
+    </linearGradient>
+    <linearGradient id="blkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7B8085"/>
+      <stop offset="1" stop-color="#4B5055"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- Block 1 (back) -->
+  <g transform="translate(80,90)">
+    <polygon points="0,30 50,5 170,5 120,30" fill="url(#blkTop)" stroke="#3B3F44" stroke-width="1"/>
+    <polygon points="120,30 170,5 170,80 120,105" fill="url(#blkSide)" stroke="#3B3F44" stroke-width="1"/>
+    <rect x="0" y="30" width="120" height="75" fill="url(#blkFront)" stroke="#3B3F44" stroke-width="1"/>
+    <!-- Hollow holes -->
+    <ellipse cx="30" cy="20" rx="13" ry="6" fill="#2B2F34"/>
+    <ellipse cx="85" cy="20" rx="13" ry="6" fill="#2B2F34"/>
+    <ellipse cx="140" cy="20" rx="13" ry="6" fill="#2B2F34"/>
+  </g>
+
+  <!-- Block 2 (front, offset) -->
+  <g transform="translate(150,150)">
+    <polygon points="0,30 50,5 170,5 120,30" fill="url(#blkTop)" stroke="#3B3F44" stroke-width="1"/>
+    <polygon points="120,30 170,5 170,80 120,105" fill="url(#blkSide)" stroke="#3B3F44" stroke-width="1"/>
+    <rect x="0" y="30" width="120" height="75" fill="url(#blkFront)" stroke="#3B3F44" stroke-width="1"/>
+    <ellipse cx="30" cy="20" rx="13" ry="6" fill="#2B2F34"/>
+    <ellipse cx="85" cy="20" rx="13" ry="6" fill="#2B2F34"/>
+    <ellipse cx="140" cy="20" rx="13" ry="6" fill="#2B2F34"/>
+    <!-- Red branding stripe -->
+    <rect x="0" y="55" width="120" height="6" fill="#ED1C24" opacity="0.85"/>
+  </g>
+
+  <ellipse cx="200" cy="265" rx="170" ry="6" fill="#000" opacity="0.1"/>
+
+  <!-- Label -->
+  <g transform="translate(305,30)">
+    <rect width="80" height="28" rx="6" fill="#ED1C24"/>
+    <text x="40" y="19" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#FFFFFF">BLOCKS</text>
+  </g>
+</svg>

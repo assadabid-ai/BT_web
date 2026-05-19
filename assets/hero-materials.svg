@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1B1B"/>
+      <stop offset="0.6" stop-color="#151515"/>
+      <stop offset="1" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <linearGradient id="cementBag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A3A3A"/>
+      <stop offset="1" stop-color="#1B1B1B"/>
+    </linearGradient>
+    <linearGradient id="sandPile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D4B896"/>
+      <stop offset="1" stop-color="#A88860"/>
+    </linearGradient>
+    <linearGradient id="brick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B83D2A"/>
+      <stop offset="1" stop-color="#8B2820"/>
+    </linearGradient>
+    <linearGradient id="rod" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9CA3AF"/>
+      <stop offset="0.5" stop-color="#D1D5DB"/>
+      <stop offset="1" stop-color="#4B4B4B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ED1C24" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#ED1C24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="500" rx="24" fill="url(#heroBg)"/>
+
+  <!-- Red glow accent -->
+  <circle cx="450" cy="120" r="180" fill="url(#glow)"/>
+
+  <!-- Red wave accent (signature of business card) -->
+  <path d="M0 400 Q150 340 300 380 T600 360 L600 500 L0 500 Z" fill="#ED1C24" opacity="0.95"/>
+  <path d="M0 420 Q150 360 300 400 T600 380 L600 500 L0 500 Z" fill="#C8101A" opacity="0.5"/>
+
+  <!-- Decorative grid lines -->
+  <g stroke="#FFFFFF" stroke-width="0.5" opacity="0.04">
+    <line x1="0" y1="60" x2="600" y2="60"/>
+    <line x1="0" y1="120" x2="600" y2="120"/>
+    <line x1="0" y1="180" x2="600" y2="180"/>
+    <line x1="0" y1="240" x2="600" y2="240"/>
+    <line x1="100" y1="0" x2="100" y2="500"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="300" y1="0" x2="300" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="500" y1="0" x2="500" y2="500"/>
+  </g>
+
+  <!-- Header label -->
+  <g transform="translate(30,40)">
+    <rect width="170" height="32" rx="16" fill="#ED1C24"/>
+    <circle cx="20" cy="16" r="5" fill="#FFFFFF"/>
+    <text x="40" y="21" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#FFFFFF">BUILDING MATERIALS</text>
+  </g>
+
+  <!-- Cement bags stacked (left) -->
+  <g transform="translate(60,200)">
+    <!-- Back bag -->
+    <path d="M0 25 Q0 0 22 0 L110 0 Q132 0 132 25 L132 145 Q132 160 117 160 L15 160 Q0 160 0 145 Z" fill="url(#cementBag)" stroke="#000" stroke-width="1"/>
+    <rect x="44" y="0" width="44" height="10" rx="3" fill="#0B0B0B"/>
+    <rect x="14" y="45" width="104" height="30" rx="3" fill="#ED1C24"/>
+    <text x="66" y="65" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">CEMENT</text>
+    <rect x="14" y="82" width="104" height="2" fill="#ED1C24" opacity="0.6"/>
+    <text x="66" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#FFFFFF" opacity="0.8">PREMIUM 50KG</text>
+  </g>
+
+  <!-- Front cement bag -->
+  <g transform="translate(140,250)">
+    <path d="M0 22 Q0 0 20 0 L100 0 Q120 0 120 22 L120 130 Q120 145 107 145 L13 145 Q0 145 0 130 Z" fill="#2A2A2A" stroke="#000" stroke-width="1"/>
+    <rect x="40" y="0" width="40" height="8" rx="3" fill="#0B0B0B"/>
+    <rect x="12" y="38" width="96" height="26" rx="3" fill="#ED1C24"/>
+    <text x="60" y="55" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">CEMENT</text>
+    <text x="60" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="700" fill="#FFFFFF" opacity="0.7">50 KG</text>
+  </g>
+
+  <!-- Steel rods (top right) -->
+  <g transform="translate(320,90) rotate(-12)">
+    <rect x="0" y="0" width="220" height="13" rx="6" fill="url(#rod)" stroke="#1B1B1B" stroke-width="1"/>
+    <g opacity="0.5">
+      <line x1="20" y1="0" x2="16" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="50" y1="0" x2="46" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="80" y1="0" x2="76" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="110" y1="0" x2="106" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="140" y1="0" x2="136" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="170" y1="0" x2="166" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="200" y1="0" x2="196" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+    </g>
+  </g>
+  <g transform="translate(310,115) rotate(-12)">
+    <rect x="0" y="0" width="230" height="13" rx="6" fill="url(#rod)" stroke="#1B1B1B" stroke-width="1"/>
+    <g opacity="0.5">
+      <line x1="25" y1="0" x2="21" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="55" y1="0" x2="51" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="85" y1="0" x2="81" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="115" y1="0" x2="111" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="145" y1="0" x2="141" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="175" y1="0" x2="171" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="205" y1="0" x2="201" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+    </g>
+  </g>
+  <g transform="translate(305,140) rotate(-12)">
+    <rect x="0" y="0" width="225" height="13" rx="6" fill="url(#rod)" stroke="#1B1B1B" stroke-width="1"/>
+    <g opacity="0.5">
+      <line x1="20" y1="0" x2="16" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="60" y1="0" x2="56" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="100" y1="0" x2="96" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="140" y1="0" x2="136" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+      <line x1="180" y1="0" x2="176" y2="13" stroke="#1B1B1B" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Bricks stacked (right) -->
+  <g transform="translate(330,240)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="55" height="22" rx="2" fill="url(#brick)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="58" y="0" width="55" height="22" rx="2" fill="#9B2A20" stroke="#5B1410" stroke-width="1"/>
+    <rect x="116" y="0" width="55" height="22" rx="2" fill="url(#brick)" stroke="#5B1410" stroke-width="1"/>
+    <!-- Row 2 -->
+    <rect x="15" y="24" width="55" height="22" rx="2" fill="#9B2A20" stroke="#5B1410" stroke-width="1"/>
+    <rect x="73" y="24" width="55" height="22" rx="2" fill="url(#brick)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="131" y="24" width="40" height="22" rx="2" fill="#9B2A20" stroke="#5B1410" stroke-width="1"/>
+    <!-- Row 3 -->
+    <rect x="0" y="48" width="55" height="22" rx="2" fill="url(#brick)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="58" y="48" width="55" height="22" rx="2" fill="#9B2A20" stroke="#5B1410" stroke-width="1"/>
+    <rect x="116" y="48" width="55" height="22" rx="2" fill="url(#brick)" stroke="#5B1410" stroke-width="1"/>
+  </g>
+
+  <!-- Sand pile (bottom front) -->
+  <g transform="translate(280,330)">
+    <path d="M0 60 Q60 10 130 30 Q200 10 270 60 Z" fill="url(#sandPile)" stroke="#6B5234" stroke-width="1"/>
+    <g fill="#6B5234" opacity="0.4">
+      <circle cx="40" cy="50" r="1.5"/>
+      <circle cx="70" cy="40" r="1.5"/>
+      <circle cx="100" cy="35" r="1.5"/>
+      <circle cx="135" cy="32" r="1.5"/>
+      <circle cx="170" cy="38" r="1.5"/>
+      <circle cx="200" cy="45" r="1.5"/>
+      <circle cx="230" cy="55" r="1.5"/>
+    </g>
+  </g>
+
+  <!-- Stone crush chunks (bottom left) -->
+  <g transform="translate(40,380)">
+    <polygon points="0,30 18,10 38,18 35,38 12,40" fill="#5A5A5A" stroke="#1B1B1B" stroke-width="1"/>
+    <polygon points="42,25 58,8 78,20 73,38 50,42" fill="#6B6B6B" stroke="#1B1B1B" stroke-width="1"/>
+    <polygon points="85,30 100,15 118,22 113,40 92,42" fill="#7B7B7B" stroke="#1B1B1B" stroke-width="1"/>
+    <polygon points="125,28 142,12 162,18 158,38 132,40" fill="#5A5A5A" stroke="#1B1B1B" stroke-width="1"/>
+    <polygon points="170,32 185,18 202,25 198,42 178,44" fill="#6B6B6B" stroke="#1B1B1B" stroke-width="1"/>
+    <polygon points="208,30 222,15 240,22 235,40 215,42" fill="#7B7B7B" stroke="#1B1B1B" stroke-width="1"/>
+  </g>
+
+  <!-- Tagline at bottom -->
+  <g transform="translate(30,455)">
+    <text x="0" y="0" font-family="Arial Black,sans-serif" font-size="18" font-weight="900" fill="#FFFFFF">QUALITY · STRENGTH · TRUST</text>
+  </g>
+
+  <!-- Decorative dots -->
+  <g fill="#ED1C24">
+    <circle cx="540" cy="60" r="4"/>
+    <circle cx="555" cy="60" r="4" opacity="0.5"/>
+    <circle cx="570" cy="60" r="4" opacity="0.25"/>
+  </g>
+</svg>

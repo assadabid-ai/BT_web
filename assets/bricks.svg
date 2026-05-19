@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAFAFA"/>
+      <stop offset="1" stop-color="#F3F4F6"/>
+    </linearGradient>
+    <linearGradient id="brickG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B83D2A"/>
+      <stop offset="1" stop-color="#8B2820"/>
+    </linearGradient>
+    <linearGradient id="brickG2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A03020"/>
+      <stop offset="1" stop-color="#6B1A14"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- Brick stack: rows of bricks staggered -->
+  <!-- Row 1 (bottom) -->
+  <g>
+    <rect x="50" y="220" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="115" y="220" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="180" y="220" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="245" y="220" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="310" y="220" width="42" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+  </g>
+  <!-- Row 2 -->
+  <g>
+    <rect x="35" y="190" width="42" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="80" y="190" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="145" y="190" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="210" y="190" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="275" y="190" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="340" y="190" width="22" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+  </g>
+  <!-- Row 3 -->
+  <g>
+    <rect x="55" y="160" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="120" y="160" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="185" y="160" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="250" y="160" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="315" y="160" width="42" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+  </g>
+  <!-- Row 4 -->
+  <g>
+    <rect x="80" y="130" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="145" y="130" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="210" y="130" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="275" y="130" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+  </g>
+  <!-- Row 5 (top) -->
+  <g>
+    <rect x="120" y="100" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="185" y="100" width="62" height="28" rx="2" fill="url(#brickG)" stroke="#5B1410" stroke-width="1"/>
+    <rect x="250" y="100" width="62" height="28" rx="2" fill="url(#brickG2)" stroke="#5B1410" stroke-width="1"/>
+  </g>
+
+  <!-- Highlight strokes on top of each brick -->
+  <g stroke="#D8543B" stroke-width="1" opacity="0.5">
+    <line x1="55" y1="222" x2="107" y2="222"/>
+    <line x1="120" y1="222" x2="172" y2="222"/>
+    <line x1="185" y1="222" x2="237" y2="222"/>
+    <line x1="250" y1="222" x2="302" y2="222"/>
+  </g>
+
+  <ellipse cx="200" cy="258" rx="180" ry="6" fill="#000" opacity="0.1"/>
+
+  <!-- Label -->
+  <g transform="translate(305,40)">
+    <rect width="80" height="28" rx="6" fill="#151515"/>
+    <text x="40" y="19" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#FFFFFF">BRICKS</text>
+  </g>
+</svg>
